@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fitness Tracker Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<h2>🏋️ Gymes.</h2>
+
+<ul>
+<li>🏠 Home</li>
+<li class="active">📊 Dashboard</li>
+<li>🎯 Goals</li>
+<li>📝 Activities</li>
+<li>💬 Messages</li>
+<li>⚙️ Settings</li>
+<li>🚪 Logout</li>
+</ul>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+<div class="topbar">
+
+<input
+type="text"
+placeholder="🔍 Search Here">
+
+<div class="profile">
+👤 Kavya
+</div>
+
+</div>
+
+<h1>Fitness Dashboard</h1>
+
+<!-- Cards -->
+
+<div class="cards">
+
+<div class="card heart">
+<h3>❤️ Heart Rate</h3>
+<p>85 bpm</p>
+</div>
+
+<div class="card calories">
+<h3>🔥 Calories</h3>
+<p id="totalCalories">0</p>
+</div>
+
+<div class="card steps">
+<h3>🚶 Steps</h3>
+<p id="totalSteps">0</p>
+</div>
+
+<div class="card workout">
+<h3>⏱ Workout</h3>
+<p id="totalDuration">0 mins</p>
+</div>
+
+</div>
+
+<!-- Chart -->
+
+<div class="chart-box">
+
+<h2>📈 Weekly Activity</h2>
+
+<canvas id="fitnessChart"></canvas>
+
+</div>
+
+<!-- Progress -->
+
+<div class="progress-card">
+
+<h2>🎯 Daily Goal</h2>
+
+<div class="progress">
+
+<div id="progressFill"></div>
+
+</div>
+
+<p id="progressText">0%</p>
+
+</div>
+
+<!-- Recommendations -->
+
+<div class="recommend">
+
+<h2>🏆 Recommended Workouts</h2>
+
+<div class="workout-card">
+🏃 Running Challenge
+<span>30 mins</span>
+</div>
+
+<div class="workout-card">
+🚴 Cycling Session
+<span>45 mins</span>
+</div>
+
+<div class="workout-card">
+🧘 Yoga For Beginners
+<span>20 mins</span>
+</div>
+
+<div class="workout-card">
+💪 Full Body Workout
+<span>40 mins</span>
+</div>
+
+</div>
+
+<!-- Add Activity -->
+
+<div class="form-section">
+
+<h2>➕ Add Activity</h2>
+
+<input id="exercise"
+placeholder="Exercise">
+
+<input id="duration"
+type="number"
+placeholder="Duration">
+
+<input id="calories"
+type="number"
+placeholder="Calories">
+
+<input id="steps"
+type="number"
+placeholder="Steps">
+
+<input id="date"
+type="date">
+
+<button onclick="addActivity()">
+Add Activity
+</button>
+
+</div>
+
+<!-- Table -->
+
+<div class="history">
+
+<h2>📋 Activity History</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Date</th>
+<th>Exercise</th>
+<th>Duration</th>
+<th>Calories</th>
+<th>Steps</th>
+<th>Delete</th>
+</tr>
+
+</thead>
+
+<tbody id="activityTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
